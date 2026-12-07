@@ -2,6 +2,7 @@
 Cultivation-dependent and -independent characterization of manhole methanogens
 
 <h2>Content</h2>
+
 - scripts
   - analyze_cbah_phylo.R: R script used to analyze the phylogeny of conjugated bile acid hydrolases (CBAHs) found in select bacteria and <i>Methanobrevibacter smithii</i> and <i>M. intestini</i>
   - manhole_mbb_analysis.R: R script used to analyze the phylogeny of <i>Methanobrevibacter</i> spp. including those found in this study
