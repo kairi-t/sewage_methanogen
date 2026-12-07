@@ -1,0 +1,24 @@
+taxon,genome_accession,type_strain
+Candidatus Methanobrevibacter cononymphae,BAABUN01.1,Ca. M. cononymphae CfMbvSV14
+Candidatus Methanobinarius endosymbioticus,GCA_003315655.1,Ca. M. endosymbioticus NOE
+Methanobrevibacter smithii ,GCF_000016525.1,M. smithii PS
+Methanobrevibacter ruminantium ,GCF_000024185.1,M. ruminantium M1
+Methanobrevibacter boviskoreani ,GCF_000320505.1,M. boviskoreani JH1
+Methanobrevibacter wolinii ,GCF_000621965.1,M. wolinii SH
+Methanobrevibacter filiformis ,GCF_001639265.1,M. filiformis RFM-3
+Methanobrevibacter oralis ,GCF_001639275.1,M. oralis ZR
+Methanobrevibacter cuticularis ,GCF_001639285.1,M. cuticularis RFM-1
+Methanobrevibacter curvatus,GCF_001639295.1,M. curvatus RFM-2
+Methanobrevibacter arboriphilus,GCF_002072215.1,M. arboriphilus DH1
+Methanobrevibacter intestini,GCF_002252585.1,M. intestini WWM1085
+Methanobrevibacter woesei ,GCF_003111605.1,M. woesei GS
+Methanobrevibacter thaueri ,GCF_003111625.1,M. thaueri CW
+Methanobrevibacter gottschalkii ,GCF_003814835.1,M. gottschalkii HO
+Methanobrevibacter acididurans,GCF_046197875.1,M. acididurans ATM
+Methanobrevibacter millerae,GCF_900103415.1,M. millerae ZA-10
+Methanobrevibacter olleyae,GCF_900114585.1,M. olleyae KM1H5-1P
+Methanobacterium formicicum,GCF_029848115.1,M. formicicum DSM1535
+Methanobrevibacter sp.,bin.004.fasta_assembly,M. sp002495685
+Methanobrevibacter intestini,aw5_SPAdes.Assembly,M. intestini AW0005
+Methanobrevibacter intestini,aw8_SPAdes.Assembly,M. intestini AW0008
+Methanobrevibacter intestini,aw9_SPAdes.Assembly,M. intestini AW0009
